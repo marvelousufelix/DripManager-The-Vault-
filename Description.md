@@ -1,0 +1,1 @@
+DripManager (The Vault) is the financial adapter for the Tidal Protocol. It integrates with Drips V2 to harvest continuous streaming assets into liquid pools. By separating "Stream" logic from "Claim" logic, it provides a secure, immutable gateway that transforms real-time funding into discrete rewards for contributors.
